@@ -1,0 +1,233 @@
+[
+  {
+    "english": "usb flash driver",
+    "russian": "драйвер USB Flash",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:04:26"
+  },
+  {
+    "english": "at some point",
+    "russian": "в какой-то момент",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:05:06"
+  },
+  {
+    "english": "carry around with you",
+    "russian": "носить с собой",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:05:21"
+  },
+  {
+    "english": "at the most basic level",
+    "russian": "на самом базисном уровне",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:05:44"
+  },
+  {
+    "english": "storing",
+    "russian": "Хранение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:06:04"
+  },
+  {
+    "english": "actually",
+    "russian": "на самом деле",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:07:41"
+  },
+  {
+    "english": "a bunch of",
+    "russian": "куча",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:07:53"
+  },
+  {
+    "english": "lock",
+    "russian": "заблокировано",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:08:12"
+  },
+  {
+    "english": "turn into",
+    "russian": "превратиться в",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:08:33"
+  },
+  {
+    "english": "plugg in",
+    "russian": "подключить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:09:03"
+  },
+  {
+    "english": "lock down",
+    "russian": "заблокировать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:09:24"
+  },
+  {
+    "english": "deny access",
+    "russian": "Запретить доступ",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:09:36"
+  },
+  {
+    "english": "password",
+    "russian": "пароль",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:09:45"
+  },
+  {
+    "english": "portable",
+    "russian": "переносной",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:09:57"
+  },
+  {
+    "english": "tablet",
+    "russian": "планшет",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:10:20"
+  },
+  {
+    "english": "run apps",
+    "russian": "запускать приложения",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:10:39"
+  },
+  {
+    "english": "download",
+    "russian": "загрузка",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:10:54"
+  },
+  {
+    "english": "install",
+    "russian": "установить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:11:09"
+  },
+  {
+    "english": "utilities",
+    "russian": "вспомогательные среды",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:11:41"
+  },
+  {
+    "english": "hit with",
+    "russian": "заразить пк, ударить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:12:15"
+  },
+  {
+    "english": "render useless",
+    "russian": "сделать бесполезным",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:12:35"
+  },
+  {
+    "english": "crippled",
+    "russian": "Искалеченный/поврежденный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:13:09"
+  },
+  {
+    "english": "malware",
+    "russian": "вредоносная программа",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:14:06"
+  },
+  {
+    "english": "no time",
+    "russian": "быстро",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:14:28"
+  },
+  {
+    "english": "operating system",
+    "russian": "операционная система",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:15:14"
+  },
+  {
+    "english": "booting",
+    "russian": "загрузка",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:15:34"
+  },
+  {
+    "english": "requrements",
+    "russian": "ТРЕБОВАНИЯ",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:16:07"
+  },
+  {
+    "english": "complete instuction",
+    "russian": "полная инстинкция",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:16:38"
+  },
+  {
+    "english": "encrypt",
+    "russian": "шифрования",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:16:54"
+  },
+  {
+    "english": "top secret information",
+    "russian": "Секретная информация",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:17:11"
+  },
+  {
+    "english": "scramble",
+    "russian": "шифровать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:17:54"
+  },
+  {
+    "english": "secure password",
+    "russian": "Надежный пароль",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:18:13"
+  },
+  {
+    "english": "detailed instruction",
+    "russian": "Подробная инструкция",
+    "example": "",
+    "known": false,
+    "created": "2025-10-28 14:18:30"
+  }
+]

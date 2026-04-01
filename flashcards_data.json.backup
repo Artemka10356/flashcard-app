@@ -1,0 +1,365 @@
+{
+  "Общие": [],
+  "Диктант": [
+    {
+      "english": "appropriate",
+      "russian": "привести в порядок / подходящий",
+      "example": "похуй",
+      "created": "2025-09-17 10:02:55",
+      "known": false
+    },
+    {
+      "english": "assumption",
+      "russian": "предположение",
+      "example": "похуй тоже",
+      "created": "2025-09-17 10:03:53",
+      "known": false
+    }
+  ],
+  "Диктант 30 сентября": [
+    {
+      "english": "consider",
+      "russian": "рассматривать",
+      "example": "",
+      "created": "2025-09-29 11:13:29",
+      "known": false
+    },
+    {
+      "english": "applied",
+      "russian": "применяемый",
+      "example": "",
+      "created": "2025-09-29 11:13:46",
+      "known": false
+    },
+    {
+      "english": "pioneered",
+      "russian": "быть первооткрывателем",
+      "example": "",
+      "created": "2025-09-29 11:14:01",
+      "known": false
+    },
+    {
+      "english": "contributed",
+      "russian": "вносить вклад",
+      "example": "",
+      "created": "2025-09-29 11:14:14",
+      "known": false
+    },
+    {
+      "english": "inventer",
+      "russian": "изобретатель",
+      "example": "",
+      "created": "2025-09-29 11:14:32",
+      "known": false
+    },
+    {
+      "english": "stored program digital computer",
+      "russian": "комп с сохраненной программой",
+      "example": "",
+      "created": "2025-09-29 11:15:10",
+      "known": false
+    },
+    {
+      "english": "physicist",
+      "russian": "физик",
+      "example": "",
+      "created": "2025-09-29 11:15:21",
+      "known": false
+    },
+    {
+      "english": "fairly (pass)",
+      "russian": "вряд ли, относительно, довольно, изрядно, более менее",
+      "example": "",
+      "created": "2025-09-29 11:15:33",
+      "known": false
+    },
+    {
+      "english": "likely",
+      "russian": "вероятно, возможно",
+      "example": "",
+      "created": "2025-09-29 11:15:45",
+      "known": false
+    },
+    {
+      "english": "extends",
+      "russian": "расширяться",
+      "example": "",
+      "created": "2025-09-29 11:15:54",
+      "known": true
+    },
+    {
+      "english": "currently",
+      "russian": "в настоящий момент",
+      "example": "",
+      "created": "2025-09-29 11:16:08",
+      "known": true
+    },
+    {
+      "english": "conceive",
+      "russian": "постигать",
+      "example": "",
+      "created": "2025-09-29 11:16:16",
+      "known": false
+    },
+    {
+      "english": "exceed",
+      "russian": "превосходить",
+      "example": "",
+      "created": "2025-09-29 11:16:31",
+      "known": false
+    },
+    {
+      "english": "by virtue",
+      "russian": "посредством, при помощи",
+      "example": "",
+      "created": "2025-09-29 11:16:51",
+      "known": true
+    },
+    {
+      "english": "average",
+      "russian": "средний, среднестатистический",
+      "example": "",
+      "created": "2025-09-29 11:17:12",
+      "known": true
+    },
+    {
+      "english": "researchers",
+      "russian": "исследователи",
+      "example": "",
+      "created": "2025-09-29 11:17:50",
+      "known": true
+    },
+    {
+      "english": "electronic circuits",
+      "russian": "электросхемы",
+      "example": "",
+      "created": "2025-09-29 11:18:06",
+      "known": true
+    },
+    {
+      "english": "constrain",
+      "russian": "ограничивать, сдерживать",
+      "example": "",
+      "created": "2025-09-29 11:18:25",
+      "known": false
+    },
+    {
+      "english": "best-case  scenario",
+      "russian": "лучший вариант развития событий",
+      "example": "",
+      "created": "2025-09-29 11:18:57",
+      "known": true
+    },
+    {
+      "english": "labor-saving device",
+      "russian": "устройство сберегающее труд",
+      "example": "",
+      "created": "2025-09-29 11:20:15",
+      "known": true
+    },
+    {
+      "english": "drudgery",
+      "russian": "тяжелый труд, каторга",
+      "example": "",
+      "created": "2025-09-29 11:20:31",
+      "known": true
+    },
+    {
+      "english": "circumstance",
+      "russian": "обстоятельство",
+      "example": "",
+      "created": "2025-09-29 11:20:53",
+      "known": false
+    },
+    {
+      "english": "questionable",
+      "russian": "сомнительный, спорный",
+      "example": "",
+      "created": "2025-09-29 11:21:11",
+      "known": true
+    },
+    {
+      "english": "witness",
+      "russian": "свидетель, стать свидетелем",
+      "example": "",
+      "created": "2025-09-29 11:21:30",
+      "known": true
+    },
+    {
+      "english": "inequality",
+      "russian": "неравенство",
+      "example": "",
+      "created": "2025-09-29 11:21:55",
+      "known": true
+    },
+    {
+      "english": "absent",
+      "russian": "отсутствующий",
+      "example": "",
+      "created": "2025-09-29 11:22:06",
+      "known": true
+    },
+    {
+      "english": "deploy",
+      "russian": "пустить в ход",
+      "example": "",
+      "created": "2025-09-29 11:22:31",
+      "known": true
+    },
+    {
+      "english": "breakthrough",
+      "russian": "прорыв",
+      "example": "",
+      "created": "2025-09-29 11:22:43",
+      "known": true
+    },
+    {
+      "english": "referencing",
+      "russian": "отсылка, ссылка",
+      "example": "",
+      "created": "2025-09-29 11:23:01",
+      "known": true
+    },
+    {
+      "english": "non sequitur",
+      "russian": "абсурд, нелогично",
+      "example": "",
+      "created": "2025-09-29 11:23:24",
+      "known": false
+    },
+    {
+      "english": "urgency",
+      "russian": "спешка, срочность",
+      "example": "",
+      "created": "2025-09-29 11:23:55",
+      "known": true
+    },
+    {
+      "english": "can't help but",
+      "russian": "не могут не",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 13:53:35"
+    },
+    {
+      "english": "literally",
+      "russian": "буквально",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 13:53:44"
+    },
+    {
+      "english": "extensions",
+      "russian": "расширение, продолжение",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 13:54:02"
+    },
+    {
+      "english": "prudent",
+      "russian": "благоразумный",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 13:55:46"
+    },
+    {
+      "english": "directly",
+      "russian": "непосредственно",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 13:56:31"
+    },
+    {
+      "english": "seemlessly",
+      "russian": "легко",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:00:01"
+    },
+    {
+      "english": "integrate",
+      "russian": "интегрировать, сравнивать",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:00:34"
+    },
+    {
+      "english": "perceive",
+      "russian": "воспринимать",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:01:14"
+    },
+    {
+      "english": "provided",
+      "russian": "при условии",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:01:32"
+    },
+    {
+      "english": "solution of the problem",
+      "russian": "решение проблемы",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:02:44"
+    },
+    {
+      "english": "avoid",
+      "russian": "избегать",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:04:38"
+    },
+    {
+      "english": "be aligned with",
+      "russian": "в согласии с чем-то",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:05:00"
+    },
+    {
+      "english": "initial",
+      "russian": "начальный, стартовый",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:11:22"
+    },
+    {
+      "english": "consequences",
+      "russian": "последствия",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:12:03"
+    },
+    {
+      "english": "computational system",
+      "russian": "вычислительная система",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:12:23"
+    },
+    {
+      "english": "continuously",
+      "russian": "непрерывно",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:12:58"
+    },
+    {
+      "english": "cognition",
+      "russian": "познание",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:13:47"
+    },
+    {
+      "english": "make sure",
+      "russian": "убедиться",
+      "example": "",
+      "known": false,
+      "created": "2025-09-30 14:13:57"
+    }
+  ],
+  "диктант 14 октября": []
+}

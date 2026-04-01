@@ -1,0 +1,898 @@
+[
+  {
+    "english": "nod",
+    "russian": "кивок",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:09:21"
+  },
+  {
+    "english": "inquire",
+    "russian": "спрашивать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:09:55"
+  },
+  {
+    "english": "hesitate",
+    "russian": "сомневаться",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:10:28"
+  },
+  {
+    "english": "vigilant",
+    "russian": "бдительный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:11:24"
+  },
+  {
+    "english": "renovated",
+    "russian": "отремонтированный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:16:38"
+  },
+  {
+    "english": "dignity",
+    "russian": "достоинство",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:18:36"
+  },
+  {
+    "english": "assumption",
+    "russian": "предположение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:19:19"
+  },
+  {
+    "english": "opportunity",
+    "russian": "возможность",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:19:31"
+  },
+  {
+    "english": "acquainted",
+    "russian": "знакомый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:19:42"
+  },
+  {
+    "english": "embarrassment",
+    "russian": "смущение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:22:07"
+  },
+  {
+    "english": "inexplicable",
+    "russian": "необъяснимый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:22:29"
+  },
+  {
+    "english": "guidance",
+    "russian": "руководство",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:22:53"
+  },
+  {
+    "english": "separate",
+    "russian": "отдельный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 14:23:09"
+  },
+  {
+    "english": "inconvenient",
+    "russian": "неудобный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 16:47:32"
+  },
+  {
+    "english": "shivering",
+    "russian": "дрожь",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 16:48:06"
+  },
+  {
+    "english": "denials",
+    "russian": "отрицания",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 16:48:20"
+  },
+  {
+    "english": "intimidate",
+    "russian": "запугивать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:02:07"
+  },
+  {
+    "english": "dissatisfied",
+    "russian": "неудовлетворенный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:05:01"
+  },
+  {
+    "english": "predecessors",
+    "russian": "предшественники",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:07:18"
+  },
+  {
+    "english": "benefit",
+    "russian": "выгода",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:09:24"
+  },
+  {
+    "english": "rumors",
+    "russian": "слухи",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:11:28"
+  },
+  {
+    "english": "gossip",
+    "russian": "слух",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:11:36"
+  },
+  {
+    "english": "yield",
+    "russian": "урожай",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:11:57"
+  },
+  {
+    "english": "regarless",
+    "russian": "несмотря ни на что",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:12:16"
+  },
+  {
+    "english": "approaching",
+    "russian": "приближается",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:12:31"
+  },
+  {
+    "english": "bland",
+    "russian": "мягкий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:13:29"
+  },
+  {
+    "english": "sneeze",
+    "russian": "чихать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:14:13"
+  },
+  {
+    "english": "pounding",
+    "russian": "стучать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:14:46"
+  },
+  {
+    "english": "thrusting",
+    "russian": "толкающий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:14:53"
+  },
+  {
+    "english": "wage",
+    "russian": "заработная плата",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:15:26"
+  },
+  {
+    "english": "tough",
+    "russian": "жесткий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:15:38"
+  },
+  {
+    "english": "restrictions",
+    "russian": "ограничения",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:15:49"
+  },
+  {
+    "english": "regretful",
+    "russian": "сожалеющий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:16:29"
+  },
+  {
+    "english": "irrelevant",
+    "russian": "не имеющий отношения",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:17:06"
+  },
+  {
+    "english": "bitter",
+    "russian": "горький",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:17:37"
+  },
+  {
+    "english": "sour",
+    "russian": "кислый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:17:54"
+  },
+  {
+    "english": "hesitating",
+    "russian": "колеблющийся",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:18:08"
+  },
+  {
+    "english": "cruel",
+    "russian": "жестокий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:18:37"
+  },
+  {
+    "english": "fluttering",
+    "russian": "порхающий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:19:33"
+  },
+  {
+    "english": "expression",
+    "russian": "выражение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:20:12"
+  },
+  {
+    "english": "regret",
+    "russian": "сожалеть",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:21:08"
+  },
+  {
+    "english": "slid",
+    "russian": "скользнул",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:21:43"
+  },
+  {
+    "english": "relieve",
+    "russian": "облегчить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:22:13"
+  },
+  {
+    "english": "stretch",
+    "russian": "потягиваться",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:22:42"
+  },
+  {
+    "english": "juncture",
+    "russian": "пересечение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:23:26"
+  },
+  {
+    "english": "quench",
+    "russian": "гасить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:23:38"
+  },
+  {
+    "english": "toss",
+    "russian": "бросать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:24:06"
+  },
+  {
+    "english": "lust",
+    "russian": "похоть",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:24:19"
+  },
+  {
+    "english": "glistening",
+    "russian": "блестящий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:24:28"
+  },
+  {
+    "english": "tore",
+    "russian": "порвал",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:24:50"
+  },
+  {
+    "english": "impatient",
+    "russian": "нетерпеливый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:25:09"
+  },
+  {
+    "english": "greedy",
+    "russian": "жадный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:25:35"
+  },
+  {
+    "english": "tickles",
+    "russian": "щекочет",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:25:52"
+  },
+  {
+    "english": "extinguish",
+    "russian": "гасить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:26:17"
+  },
+  {
+    "english": "wafted",
+    "russian": "донесся",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:26:39"
+  },
+  {
+    "english": "her gasps",
+    "russian": "ее вздохи",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:27:19"
+  },
+  {
+    "english": "gasp",
+    "russian": "задыхаться",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:27:24"
+  },
+  {
+    "english": "intensifying",
+    "russian": "усиление",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:27:34"
+  },
+  {
+    "english": "caress",
+    "russian": "ласкать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:27:40"
+  },
+  {
+    "english": "groin",
+    "russian": "пах",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:28:40"
+  },
+  {
+    "english": "tremble",
+    "russian": "дрожать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:28:52"
+  },
+  {
+    "english": "violent",
+    "russian": "жестокий",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:29:02"
+  },
+  {
+    "english": "exhale",
+    "russian": "выдохнуть",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:29:10"
+  },
+  {
+    "english": "whet",
+    "russian": "точить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:29:23"
+  },
+  {
+    "english": "pressure",
+    "russian": "давление",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:29:45"
+  },
+  {
+    "english": "firmly",
+    "russian": "твердо",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:30:53"
+  },
+  {
+    "english": "thrust",
+    "russian": "толкать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:31:37"
+  },
+  {
+    "english": "sefuctive",
+    "russian": "соблазнительный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:31:51"
+  },
+  {
+    "english": "moan",
+    "russian": "стон",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:31:56"
+  },
+  {
+    "english": "tight",
+    "russian": "тугой",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:33:14"
+  },
+  {
+    "english": "fierce",
+    "russian": "яростный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:33:55"
+  },
+  {
+    "english": "penetrate",
+    "russian": "проникать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:34:58"
+  },
+  {
+    "english": "nostrils",
+    "russian": "ноздри",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:35:11"
+  },
+  {
+    "english": "scent",
+    "russian": "запах",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:35:18"
+  },
+  {
+    "english": "desire",
+    "russian": "желание",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:35:34"
+  },
+  {
+    "english": "to spurt",
+    "russian": "извергаться",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:36:18"
+  },
+  {
+    "english": "accomplishment",
+    "russian": "достижение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:36:31"
+  },
+  {
+    "english": "panting",
+    "russian": "тяжело дыша",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:36:54"
+  },
+  {
+    "english": "to swung",
+    "russian": "качаться",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:37:16"
+  },
+  {
+    "english": "waist",
+    "russian": "талия",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:37:22"
+  },
+  {
+    "english": "doppelganger",
+    "russian": "двойник",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:37:49"
+  },
+  {
+    "english": "sprang up",
+    "russian": "вскочил",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:38:04"
+  },
+  {
+    "english": "emanate",
+    "russian": "излучать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:38:40"
+  },
+  {
+    "english": "consciousness",
+    "russian": "сознание",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:39:16"
+  },
+  {
+    "english": "prone",
+    "russian": "склонный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:39:46"
+  },
+  {
+    "english": "slutty",
+    "russian": "распутная",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:39:56"
+  },
+  {
+    "english": "flirtatious",
+    "russian": "кокетливый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:40:16"
+  },
+  {
+    "english": "intensified",
+    "russian": "усиленный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:40:28"
+  },
+  {
+    "english": "torn",
+    "russian": "разорванный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:40:53"
+  },
+  {
+    "english": "stockings",
+    "russian": "чулки",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:41:01"
+  },
+  {
+    "english": "reduce",
+    "russian": "уменьшать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:43:40"
+  },
+  {
+    "english": "arouse",
+    "russian": "возбуждать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:44:16"
+  },
+  {
+    "english": "fulfull",
+    "russian": "выполнить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:47:10"
+  },
+  {
+    "english": "former",
+    "russian": "бывший",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:48:43"
+  },
+  {
+    "english": "poverty",
+    "russian": "бедность",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:49:02"
+  },
+  {
+    "english": "frowned",
+    "russian": "нахмурился",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:52:33"
+  },
+  {
+    "english": "complaint",
+    "russian": "жалоба",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:54:24"
+  },
+  {
+    "english": "entertainer",
+    "russian": "артист",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:57:08"
+  },
+  {
+    "english": "entrepreneur",
+    "russian": "предприниматель",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:57:17"
+  },
+  {
+    "english": "charity",
+    "russian": "благотворительность",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:58:54"
+  },
+  {
+    "english": "fraud",
+    "russian": "мошенничество",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:59:40"
+  },
+  {
+    "english": "exchange",
+    "russian": "обмен",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 21:59:59"
+  },
+  {
+    "english": "destined",
+    "russian": "предназначенный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:06:01"
+  },
+  {
+    "english": "seize",
+    "russian": "захватывать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:06:10"
+  },
+  {
+    "english": "make up",
+    "russian": "составить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:06:19"
+  },
+  {
+    "english": "daze",
+    "russian": "ошеломить",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:07:23"
+  },
+  {
+    "english": "invading",
+    "russian": "вторжение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:08:09"
+  },
+  {
+    "english": "attitude",
+    "russian": "отношение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:08:40"
+  },
+  {
+    "english": "guilty",
+    "russian": "виновный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:08:47"
+  },
+  {
+    "english": "courted",
+    "russian": "ухаживал",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:11:31"
+  },
+  {
+    "english": "tear",
+    "russian": "рвать",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:12:47"
+  },
+  {
+    "english": "teared up",
+    "russian": "прослезился",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:12:57"
+  },
+  {
+    "english": "injury",
+    "russian": "рана",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:13:54"
+  },
+  {
+    "english": "netizen",
+    "russian": "пользователь сети",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:14:38"
+  },
+  {
+    "english": "hid",
+    "russian": "спрятал",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:15:32"
+  },
+  {
+    "english": "approval",
+    "russian": "одобрение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:15:42"
+  },
+  {
+    "english": "frighteningly",
+    "russian": "пугающе",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:17:50"
+  },
+  {
+    "english": "fragrant",
+    "russian": "ароматный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:17:58"
+  },
+  {
+    "english": "dilute",
+    "russian": "разбавлять",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:18:23"
+  },
+  {
+    "english": "possessed",
+    "russian": "одержимый",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:19:12"
+  },
+  {
+    "english": "vigorously",
+    "russian": "энергично",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:20:16"
+  },
+  {
+    "english": "incense",
+    "russian": "благовония",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:20:39"
+  },
+  {
+    "english": "seductive",
+    "russian": "соблазнительный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:21:13"
+  },
+  {
+    "english": "crotch",
+    "russian": "промежность",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:21:52"
+  },
+  {
+    "english": "temptation",
+    "russian": "искушение",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:22:01"
+  },
+  {
+    "english": "flesh",
+    "russian": "плоть",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:22:07"
+  },
+  {
+    "english": "translucent",
+    "russian": "полупрозрачный",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:22:36"
+  },
+  {
+    "english": "abdomen",
+    "russian": "живот",
+    "example": "",
+    "known": false,
+    "created": "2025-10-26 22:27:04"
+  }
+]

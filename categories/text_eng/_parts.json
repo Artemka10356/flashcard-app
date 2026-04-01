@@ -1,0 +1,590 @@
+{
+  "parts_enabled": true,
+  "part_size": 20,
+  "parts": [
+    {
+      "name": "Часть 1",
+      "cards": [
+        {
+          "english": "recent",
+          "russian": "недавний",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:14:02"
+        },
+        {
+          "english": "brief",
+          "russian": "краткий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:14:37"
+        },
+        {
+          "english": "actually",
+          "russian": "на самом деле",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:15:08"
+        },
+        {
+          "english": "by which i mean",
+          "russian": "под этим я имею в виду",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:15:25"
+        },
+        {
+          "english": "research-level",
+          "russian": "исследовательский уровень",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:16:07"
+        },
+        {
+          "english": "approach",
+          "russian": "подход",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:17:10"
+        },
+        {
+          "english": "feels likely to work",
+          "russian": "кажется, что это сработает",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:17:26"
+        },
+        {
+          "english": "summarize the situation so far",
+          "russian": "подвести итог ситуации на данный момент",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:18:06"
+        },
+        {
+          "english": "decisive",
+          "russian": "решающий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:19:54"
+        },
+        {
+          "english": "contribution",
+          "russian": "вклад",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:20:10"
+        },
+        {
+          "english": "following ways",
+          "russian": "следующие способы",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:20:45"
+        },
+        {
+          "english": "suspect",
+          "russian": "подозреваю/полагаю",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:22:09"
+        },
+        {
+          "english": "observation",
+          "russian": "наблюдение",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:22:28"
+        },
+        {
+          "english": "i have come up with",
+          "russian": "я придумал",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:24:44"
+        },
+        {
+          "english": "significantly",
+          "russian": "существенно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:25:42"
+        },
+        {
+          "english": "in particular",
+          "russian": "в частности",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:25:59"
+        },
+        {
+          "english": "experience has been",
+          "russian": "сложился опыт",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:27:03"
+        },
+        {
+          "english": "hullucinated",
+          "russian": "галлюцинированный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:27:23"
+        },
+        {
+          "english": "turn out",
+          "russian": "оказаться",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:28:03"
+        },
+        {
+          "english": "well-defined",
+          "russian": "четко определенный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:29:06"
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Часть 2",
+      "cards": [
+        {
+          "english": "in a matter of seconds",
+          "russian": "в считанные секунды",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:30:08"
+        },
+        {
+          "english": "personably",
+          "russian": "лично",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:30:44"
+        },
+        {
+          "english": "precise",
+          "russian": "точный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:30:50"
+        },
+        {
+          "english": "run past",
+          "russian": "пробежать мимо/пропускать через",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:32:28"
+        },
+        {
+          "english": "offer",
+          "russian": "предложение",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:32:56"
+        },
+        {
+          "english": "sketchy",
+          "russian": "отрывочный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:33:10"
+        },
+        {
+          "english": "encourage",
+          "russian": "поощрять/провоцировать (контекст)",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:35:24"
+        },
+        {
+          "english": "fore",
+          "russian": "вперед",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:35:44"
+        },
+        {
+          "english": "indeed",
+          "russian": "действительно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:36:29"
+        },
+        {
+          "english": "supposedly",
+          "russian": "предположительно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:36:46"
+        },
+        {
+          "english": "fleshes out",
+          "russian": "конкретизируется",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:37:47"
+        },
+        {
+          "english": "withstand",
+          "russian": "выдерживать",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:38:09"
+        },
+        {
+          "english": "scrutiny",
+          "russian": "исследование/проверка",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:38:17"
+        },
+        {
+          "english": "taking this together",
+          "russian": "обобщая",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:44:30"
+        },
+        {
+          "english": "current",
+          "russian": "текущий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:44:44"
+        },
+        {
+          "english": "assessment",
+          "russian": "оценка",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:44:52"
+        },
+        {
+          "english": "collabarator",
+          "russian": "сотрудник",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:45:14"
+        },
+        {
+          "english": "especially",
+          "russian": "особенно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:47:49"
+        },
+        {
+          "english": "domain of expertise",
+          "russian": "область знаний",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:48:23"
+        },
+        {
+          "english": "unfamiliar",
+          "russian": "незнакомый",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:49:55"
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Часть 3",
+      "cards": [
+        {
+          "english": "relevant",
+          "russian": "соответствующий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:51:31"
+        },
+        {
+          "english": "thus",
+          "russian": "таким образом",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:51:50"
+        },
+        {
+          "english": "suffice",
+          "russian": "достаточно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:52:12"
+        },
+        {
+          "english": "interaction",
+          "russian": "взаимодействие",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:52:59"
+        },
+        {
+          "english": "case",
+          "russian": "случай",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:53:43"
+        },
+        {
+          "english": "provided",
+          "russian": "предоставил",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:55:26"
+        },
+        {
+          "english": "expected",
+          "russian": "ожидал",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:55:49"
+        },
+        {
+          "english": "effort",
+          "russian": "усилие",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:57:52"
+        },
+        {
+          "english": "whether",
+          "russian": "ли",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 16:58:12"
+        },
+        {
+          "english": "issue",
+          "russian": "проблема",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:00:15"
+        },
+        {
+          "english": "similarly",
+          "russian": "сходным образом",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:01:34"
+        },
+        {
+          "english": "cerainly",
+          "russian": "конечно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:02:49"
+        },
+        {
+          "english": "converge",
+          "russian": "сходиться",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:06:59"
+        },
+        {
+          "english": "fairly",
+          "russian": "весьма",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:08:50"
+        },
+        {
+          "english": "clearly",
+          "russian": "четко",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:09:05"
+        },
+        {
+          "english": "subsequence",
+          "russian": "подпоследовательность",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:09:57"
+        },
+        {
+          "english": "argue",
+          "russian": "спорить/доказать",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:12:19"
+        },
+        {
+          "english": "arbitrary",
+          "russian": "произвольный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:13:09"
+        },
+        {
+          "english": "convex",
+          "russian": "выпуклый",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:13:26"
+        },
+        {
+          "english": "hulls",
+          "russian": "корпуса",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:13:37"
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "name": "Часть 4",
+      "cards": [
+        {
+          "english": "exhibit",
+          "russian": "выставка",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:15:36"
+        },
+        {
+          "english": "decay",
+          "russian": "разлагаться",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:16:09"
+        },
+        {
+          "english": "similar",
+          "russian": "похожий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:16:39"
+        },
+        {
+          "english": "bounded",
+          "russian": "ограниченный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:17:57"
+        },
+        {
+          "english": "occure",
+          "russian": "происходит",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:20:36"
+        },
+        {
+          "english": "presence",
+          "russian": "присутствие/проявляться",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:21:49"
+        },
+        {
+          "english": "plausible",
+          "russian": "правдоподобный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:23:43"
+        },
+        {
+          "english": "estimate",
+          "russian": "оценивать",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:27:09"
+        },
+        {
+          "english": "drawbacks",
+          "russian": "недостатки",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:29:02"
+        },
+        {
+          "english": "proposals",
+          "russian": "предложения",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:29:16"
+        },
+        {
+          "english": "implies",
+          "russian": "подразумевает",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:31:11"
+        },
+        {
+          "english": "obtain",
+          "russian": "получать",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:32:29"
+        },
+        {
+          "english": "eigen",
+          "russian": "собственный",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:36:31"
+        },
+        {
+          "english": "satisfying",
+          "russian": "удовлетворяющий",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:37:08"
+        },
+        {
+          "english": "fooled",
+          "russian": "обманутый",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:37:54"
+        },
+        {
+          "english": "sufficiently",
+          "russian": "достаточно",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:47:55"
+        },
+        {
+          "english": "independent",
+          "russian": "независимый",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:49:05"
+        },
+        {
+          "english": "complained",
+          "russian": "жаловался",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:53:10"
+        },
+        {
+          "english": "twist",
+          "russian": "крутить",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:55:49"
+        },
+        {
+          "english": "back-and-forth",
+          "russian": "диалог",
+          "example": "",
+          "known": false,
+          "created": "2025-12-15 17:58:06"
+        }
+      ],
+      "enabled": true
+    }
+  ]
+}

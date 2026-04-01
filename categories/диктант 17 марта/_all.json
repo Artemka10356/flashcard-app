@@ -1,0 +1,184 @@
+[
+  {
+    "english": "hello",
+    "russian": "привет",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:49:13"
+  },
+  {
+    "english": "actually",
+    "russian": "на самом деле",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:50:58"
+  },
+  {
+    "english": "electric grid",
+    "russian": "электрическая сеть",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:51:25"
+  },
+  {
+    "english": "cloud computing",
+    "russian": "облачные вычисления",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:53:32"
+  },
+  {
+    "english": "fuzzy cloud picture",
+    "russian": "картинка нечеткого облака",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:55:06"
+  },
+  {
+    "english": "fiber optics",
+    "russian": "оптоволокно",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:55:40"
+  },
+  {
+    "english": "occasionally",
+    "russian": "изредка",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:55:51"
+  },
+  {
+    "english": "satellites",
+    "russian": "спутники",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:56:07"
+  },
+  {
+    "english": "networks",
+    "russian": "сети",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:56:18"
+  },
+  {
+    "english": "Internet protocol address",
+    "russian": "Адрес интернет-протокола",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 13:57:49"
+  },
+  {
+    "english": "Internet service provider",
+    "russian": "Интернет-провайдер",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:00:20"
+  },
+  {
+    "english": "pretend",
+    "russian": "притворяться",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:00:58"
+  },
+  {
+    "english": "digital subscriber line",
+    "russian": "цифровая абонентская линия",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:01:39"
+  },
+  {
+    "english": "coincidentally",
+    "russian": "случайно/ по случайному совпадению",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:03:00"
+  },
+  {
+    "english": "dial up",
+    "russian": "дозвониться",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:04:58"
+  },
+  {
+    "english": "retrieve",
+    "russian": "забрать/отыскать/обретать",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:06:30"
+  },
+  {
+    "english": "destination",
+    "russian": "место назначения",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:08:38"
+  },
+  {
+    "english": "reassembled",
+    "russian": "повторно собранный",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:08:49"
+  },
+  {
+    "english": "original order",
+    "russian": "первоначальный порядок",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:09:17"
+  },
+  {
+    "english": "back and forth",
+    "russian": "взад и вперед/ туда сюда",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:10:57"
+  },
+  {
+    "english": "accidentally",
+    "russian": "случайно",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:11:09"
+  },
+  {
+    "english": "directly",
+    "russian": "напрямую",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:12:23"
+  },
+  {
+    "english": "indirectly",
+    "russian": "косвенно",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:12:44"
+  },
+  {
+    "english": "equipment",
+    "russian": "оборудование",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:13:05"
+  },
+  {
+    "english": "intersect",
+    "russian": "пересекаться",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:13:58"
+  },
+  {
+    "english": "basics",
+    "russian": "основы",
+    "example": "",
+    "known": false,
+    "created": "2026-03-17 14:18:59"
+  }
+]

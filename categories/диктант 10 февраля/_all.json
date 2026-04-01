@@ -1,0 +1,443 @@
+[
+  {
+    "english": "hello",
+    "russian": "привет",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 13:56:27"
+  },
+  {
+    "english": "tool",
+    "russian": "инструмент",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:21:07"
+  },
+  {
+    "english": "store data",
+    "russian": "хранить данные",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:21:17"
+  },
+  {
+    "english": "pointless",
+    "russian": "бессмысленный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:22:10"
+  },
+  {
+    "english": "ordinary",
+    "russian": "обычный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:23:21"
+  },
+  {
+    "english": "hard drive",
+    "russian": "жесткий диск",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:23:35"
+  },
+  {
+    "english": "essence",
+    "russian": "сущность",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:24:20"
+  },
+  {
+    "english": "in binary form",
+    "russian": "в двоичной форме",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:24:32"
+  },
+  {
+    "english": "arm",
+    "russian": "рука, манипулятор",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:25:56"
+  },
+  {
+    "english": "head",
+    "russian": "голова, головка",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:26:19"
+  },
+  {
+    "english": "write data",
+    "russian": "записать данные",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:26:34"
+  },
+  {
+    "english": "specific",
+    "russian": "специфический, отдельный, конкретный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:26:55"
+  },
+  {
+    "english": "platter",
+    "russian": "блюдо, пластина, плата",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:27:12"
+  },
+  {
+    "english": "read data",
+    "russian": "читать данные",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:27:25"
+  },
+  {
+    "english": "in principle",
+    "russian": "в принципе, в целом",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:27:59"
+  },
+  {
+    "english": "key focus",
+    "russian": "ключевой фокус, момент",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:28:47"
+  },
+  {
+    "english": "precisely",
+    "russian": "именно так, точно, четко",
+    "example": "",
+    "known": false,
+    "created": "2026-02-10 14:29:05"
+  },
+  {
+    "english": "error free",
+    "russian": "без ошибок",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:29:18"
+  },
+  {
+    "english": "the first order of business",
+    "russian": "в первую очередь",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:30:57"
+  },
+  {
+    "english": "voice coil actuator",
+    "russian": "электромагнитный привод",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:31:32"
+  },
+  {
+    "english": "permanent magnet",
+    "russian": "постоянный магнит",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:34:08"
+  },
+  {
+    "english": "directly proportional",
+    "russian": "прямо пропорциональный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:35:56"
+  },
+  {
+    "english": "inversely proportional",
+    "russian": "обратно пропорционально",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:36:45"
+  },
+  {
+    "english": "be finely tuned",
+    "russian": "быть точно настроенным",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:36:59"
+  },
+  {
+    "english": "linkages",
+    "russian": "связи, связующие элементы",
+    "example": "",
+    "known": false,
+    "created": "2026-02-10 14:37:46"
+  },
+  {
+    "english": "wear",
+    "russian": "износ",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:38:12"
+  },
+  {
+    "english": "sensitive to",
+    "russian": "чувствителен к",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:38:29"
+  },
+  {
+    "english": "critical component",
+    "russian": "важный компонент",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:49:37"
+  },
+  {
+    "english": "at it's simplest",
+    "russian": "в самом простом виде",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:50:12"
+  },
+  {
+    "english": "magnetic poles",
+    "russian": "магнитные полюса",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:51:02"
+  },
+  {
+    "english": "record",
+    "russian": "записывать",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:52:32"
+  },
+  {
+    "english": "voltage spike",
+    "russian": "скачок напряжения",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:52:50"
+  },
+  {
+    "english": "represent",
+    "russian": "представлять",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:53:48"
+  },
+  {
+    "english": "corresponds",
+    "russian": "соответствует",
+    "example": "",
+    "known": false,
+    "created": "2026-02-10 14:54:06"
+  },
+  {
+    "english": "surface",
+    "russian": "поверхность",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:54:26"
+  },
+  {
+    "english": "magnetic field",
+    "russian": "магнитное поле",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:55:56"
+  },
+  {
+    "english": "ingenious",
+    "russian": "гениальный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:56:51"
+  },
+  {
+    "english": "spin",
+    "russian": "вращаться",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:58:38"
+  },
+  {
+    "english": "boundary layer",
+    "russian": "пограничный слой",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:58:51"
+  },
+  {
+    "english": "stationary",
+    "russian": "стационарный, неподвижный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:59:12"
+  },
+  {
+    "english": "outer edge",
+    "russian": "внешний край",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 14:59:27"
+  },
+  {
+    "english": "slider",
+    "russian": "ползунок",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 15:00:43"
+  },
+  {
+    "english": "self-induced",
+    "russian": "самопроизвольный",
+    "example": "",
+    "known": true,
+    "created": "2026-02-10 15:01:17"
+  },
+  {
+    "english": "adjustment",
+    "russian": "корректирование",
+    "example": "",
+    "known": false,
+    "created": "2026-02-10 15:01:31"
+  },
+  {
+    "english": "stray particles",
+    "russian": "посторонние частицы",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:01:13"
+  },
+  {
+    "english": "data loss",
+    "russian": "потеря данных",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:01:33"
+  },
+  {
+    "english": "airflow",
+    "russian": "поток воздуха",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:02:15"
+  },
+  {
+    "english": "smooth",
+    "russian": "гладкий",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:03:11"
+  },
+  {
+    "english": "roughness",
+    "russian": "шероховатый",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:05:02"
+  },
+  {
+    "english": "key element",
+    "russian": "ключевой элемент",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:06:18"
+  },
+  {
+    "english": "maintain",
+    "russian": "поддерживать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:07:36"
+  },
+  {
+    "english": "squeeze up",
+    "russian": "втиснуть, сжать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:08:49"
+  },
+  {
+    "english": "distinct",
+    "russian": "отчетливый",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:10:16"
+  },
+  {
+    "english": "distinguish",
+    "russian": "различать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:11:00"
+  },
+  {
+    "english": "sequence",
+    "russian": "последовательность",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:11:26"
+  },
+  {
+    "english": "shrink",
+    "russian": "сокращать, сжимать, уменьшать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:12:41"
+  },
+  {
+    "english": "overlap",
+    "russian": "перекрывать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:13:46"
+  },
+  {
+    "english": "superimpose",
+    "russian": "накладывать",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:14:06"
+  },
+  {
+    "english": "fuzzy signal",
+    "russian": "нечеткий сигнал",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:14:27"
+  },
+  {
+    "english": "partial response",
+    "russian": "частичный отклик",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:16:32"
+  },
+  {
+    "english": "likelihood",
+    "russian": "вероятность",
+    "example": "",
+    "known": false,
+    "created": "2026-02-24 14:16:48"
+  },
+  {
+    "english": "murky signal",
+    "russian": "неясный сигнал",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:17:09"
+  },
+  {
+    "english": "go wrong",
+    "russian": "пойти не так",
+    "example": "",
+    "known": true,
+    "created": "2026-02-24 14:18:03"
+  }
+]
